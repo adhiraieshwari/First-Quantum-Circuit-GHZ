@@ -73,10 +73,11 @@ The results show that the circuit produces only the measurement outcomes 000 and
 
 
 ### 2. Measurement Counts
-![Measurement Counts](measurement_counts.png)
+<img width="1750" height="253" alt="image" src="https://github.com/user-attachments/assets/c4172770-b0d3-41c8-8821-80affc9b84e5" />
+
 
 ### 3. Simulation Histogram
-![GHZ Histogram](ghz_histogram.png)
+
 
 ### 4. Measurement Percentages
 ![Measurement Percentages](measurement_percentages.png)
