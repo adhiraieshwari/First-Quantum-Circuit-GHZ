@@ -77,10 +77,11 @@ The results show that the circuit produces only the measurement outcomes 000 and
 
 
 ### 3. Simulation Histogram
+<img width="1792" height="664" alt="image" src="https://github.com/user-attachments/assets/97b791d4-c223-4172-9b81-03c81f925258" />
 
 
 ### 4. Measurement Percentages
-![Measurement Percentages](measurement_percentages.png)
+
 
 ## Conclusion
 This project provided hands-on experience with basic quantum circuit construction, entanglement, simulation, and measurement using Qiskit.
