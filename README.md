@@ -52,7 +52,7 @@ The results show that the circuit produces only the measurement outcomes 000 and
 *Note: Measurement counts may vary between simulation runs.*
 
 ## Project Files
-- `First_Quantum_Circuit_GHZ_Final.ipynb` – Jupyter Notebook containing the implementation and simulation.
+- `First_Quantum_Circuit_Ghz.ipynb` – Jupyter Notebook containing the implementation and simulation.
 
 ## How to Run
 1. Open the notebook using Google Colab.
