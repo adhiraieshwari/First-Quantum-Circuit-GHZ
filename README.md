@@ -66,6 +66,20 @@ The results show that the circuit produces only the measurement outcomes 000 and
 - Built and simulated a GHZ state using Qiskit.
 - Visualized quantum measurement results.
 
+## Screenshots
+
+### 1. Quantum Circuit
+![GHZ Circuit](circuit.png)
+
+### 2. Measurement Counts
+![Measurement Counts](measurement_counts.png)
+
+### 3. Simulation Histogram
+![GHZ Histogram](ghz_histogram.png)
+
+### 4. Measurement Percentages
+![Measurement Percentages](measurement_percentages.png)
+
 ## Conclusion
 This project provided hands-on experience with basic quantum circuit construction, entanglement, simulation, and measurement using Qiskit.
 
