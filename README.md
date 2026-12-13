@@ -81,6 +81,7 @@ The results show that the circuit produces only the measurement outcomes 000 and
 
 
 ### 4. Measurement Percentages
+<img width="1788" height="258" alt="image" src="https://github.com/user-attachments/assets/ecf0f7cc-3949-483c-9750-891ce1e99000" />
 
 
 ## Conclusion
