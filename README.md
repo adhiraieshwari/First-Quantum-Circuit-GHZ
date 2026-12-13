@@ -69,7 +69,8 @@ The results show that the circuit produces only the measurement outcomes 000 and
 ## Screenshots
 
 ### 1. Quantum Circuit
-![GHZ Circuit](circuit.png)
+<img width="1788" height="258" alt="image" src="https://github.com/user-attachments/assets/b6183ceb-ed75-4e45-a4e0-667e6ff51361" />
+
 
 ### 2. Measurement Counts
 ![Measurement Counts](measurement_counts.png)
